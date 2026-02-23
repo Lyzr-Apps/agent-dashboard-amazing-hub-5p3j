@@ -1,0 +1,84 @@
+{
+  "agent_name": "Data Collection Agent",
+  "agent_id": "699b9f4dac313b176acde9f0",
+  "description": "Conducts structured data collection from team members via WhatsApp \u2014 surveys, status updates, and field reports. Parses responses and organizes collected data for dashboard display.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_id": "string",
+    "campaign_title": "string",
+    "campaign_description": "string",
+    "questions": [
+      {
+        "id": "string",
+        "text": "string",
+        "type": "string"
+      }
+    ],
+    "recipients": [
+      {
+        "name": "string",
+        "status": "string",
+        "response": "string"
+      }
+    ],
+    "total_responses": "number",
+    "completion_rate": "string",
+    "engagement_score": "string",
+    "collected_data": [
+      {
+        "member": "string",
+        "answers": "string"
+      }
+    ],
+    "pending_members": [
+      "string"
+    ],
+    "summary": "string",
+    "whatsapp_messages": [
+      {
+        "recipient": "string",
+        "message": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "campaign_id": "sample string",
+    "campaign_title": "sample string",
+    "campaign_description": "sample string",
+    "questions": [
+      {
+        "id": "sample string",
+        "text": "sample string",
+        "type": "sample string"
+      }
+    ],
+    "recipients": [
+      {
+        "name": "sample string",
+        "status": "sample string",
+        "response": "sample string"
+      }
+    ],
+    "total_responses": 0,
+    "completion_rate": "sample string",
+    "engagement_score": "sample string",
+    "collected_data": [
+      {
+        "member": "sample string",
+        "answers": "sample string"
+      }
+    ],
+    "pending_members": [
+      "sample string"
+    ],
+    "summary": "sample string",
+    "whatsapp_messages": [
+      {
+        "recipient": "sample string",
+        "message": "sample string"
+      }
+    ]
+  }
+}

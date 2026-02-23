@@ -1,0 +1,55 @@
+{
+  "project": "AgentHub - Team Performance & WhatsApp Communication Platform",
+  "pattern": "Multiple Independent Agents",
+  "agents": [
+    {
+      "agent_name": "Team Coordination Agent",
+      "agent_id": "699b9f4da672b9b9376d7ea9",
+      "agent_type": "text",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "trigger": "Send Coordination Task",
+      "workspace": "Coordination Workspace",
+      "response_schema_file": "response_schemas/team_coordination_agent_response.json"
+    },
+    {
+      "agent_name": "Data Collection Agent",
+      "agent_id": "699b9f4dac313b176acde9f0",
+      "agent_type": "text",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 1,
+      "trigger": "Start Collection",
+      "workspace": "Data Collection Workspace",
+      "response_schema_file": "response_schemas/data_collection_agent_response.json"
+    },
+    {
+      "agent_name": "Training & Onboarding Agent",
+      "agent_id": "699b9f4dac313b176acde9f2",
+      "agent_type": "text",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "trigger": "Launch Training",
+      "workspace": "Training Workspace",
+      "response_schema_file": "response_schemas/training_onboarding_agent_response.json"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Input", "nodeCategory": "input"},
+      {"id": "team_coordination_agent", "type": "Agent", "label": "Team Coordination Agent", "nodeCategory": "agent"},
+      {"id": "data_collection_agent", "type": "Agent", "label": "Data Collection Agent", "nodeCategory": "agent"},
+      {"id": "training_onboarding_agent", "type": "Agent", "label": "Training & Onboarding Agent", "nodeCategory": "agent"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "team_coordination_agent"},
+      {"source": "input_node", "target": "data_collection_agent"},
+      {"source": "input_node", "target": "training_onboarding_agent"}
+    ]
+  }
+}

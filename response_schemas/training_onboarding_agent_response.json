@@ -1,0 +1,100 @@
+{
+  "agent_name": "Training & Onboarding Agent",
+  "agent_id": "699b9f4dac313b176acde9f2",
+  "description": "Delivers training modules, onboarding checklists, and knowledge checks to team members via WhatsApp. Tracks progress, scores responses, and identifies knowledge gaps.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "program_id": "string",
+    "program_title": "string",
+    "program_description": "string",
+    "program_type": "string",
+    "modules": [
+      {
+        "id": "string",
+        "title": "string",
+        "description": "string",
+        "duration": "string"
+      }
+    ],
+    "trainees": [
+      {
+        "name": "string",
+        "progress_percent": "number",
+        "quiz_score": "number",
+        "status": "string",
+        "completed_modules": "string"
+      }
+    ],
+    "total_enrolled": "number",
+    "completion_rate": "string",
+    "average_score": "string",
+    "knowledge_gaps": [
+      {
+        "topic": "string",
+        "gap_severity": "string"
+      }
+    ],
+    "quiz_questions": [
+      {
+        "question": "string",
+        "options": "string",
+        "correct_answer": "string"
+      }
+    ],
+    "summary": "string",
+    "whatsapp_messages": [
+      {
+        "recipient": "string",
+        "message": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "program_id": "sample string",
+    "program_title": "sample string",
+    "program_description": "sample string",
+    "program_type": "sample string",
+    "modules": [
+      {
+        "id": "sample string",
+        "title": "sample string",
+        "description": "sample string",
+        "duration": "sample string"
+      }
+    ],
+    "trainees": [
+      {
+        "name": "sample string",
+        "progress_percent": 0,
+        "quiz_score": 0,
+        "status": "sample string",
+        "completed_modules": "sample string"
+      }
+    ],
+    "total_enrolled": 0,
+    "completion_rate": "sample string",
+    "average_score": "sample string",
+    "knowledge_gaps": [
+      {
+        "topic": "sample string",
+        "gap_severity": "sample string"
+      }
+    ],
+    "quiz_questions": [
+      {
+        "question": "sample string",
+        "options": "sample string",
+        "correct_answer": "sample string"
+      }
+    ],
+    "summary": "sample string",
+    "whatsapp_messages": [
+      {
+        "recipient": "sample string",
+        "message": "sample string"
+      }
+    ]
+  }
+}
